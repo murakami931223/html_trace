@@ -1,0 +1,116 @@
+@charset "utf-8";
+
+/*共通部分*/
+html{
+  font-size: 100%;
+  scroll-behavior: smooth;
+}
+
+body{
+  color: #383e45;
+  font-size: 0.9rem;
+}
+
+img{
+  max-width: 100%;
+}
+
+/*wrapper*/
+.wrapper{
+  max-width: 960px;
+  margin: 0 auto;
+  align-items: center;
+  text-align: center;
+}
+
+/*サイトタイトル、ナビゲーション部分*/
+.page-header{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  margin-bottom: 8px;
+  align-items: center;
+  padding: 0 4%;
+}
+
+.logo{
+width: 125px;
+}
+
+.main-nav{
+  display: flex;
+  margin: 0 auto;
+}
+
+.main-nav a:hover{
+  color: deepskyblue;
+}
+
+.main-nav li{
+  margin-left: 28px;
+}
+
+/*main-phot*/
+.main-phot{
+  width: 100%;
+  max-width: 1920px;
+  height: 600px;
+  object-fit: cover;
+  margin-bottom: 80px;
+}
+
+/*container*/
+.container{
+  margin-bottom: 80px;
+}
+
+/*About*/
+.sub-title{
+  font-family: 'メイリオ', 'Meiryo', sans-serif;
+  font-weight: bold;
+  display: inline-block;
+  text-align: center;
+  font-size: 2rem;
+  border-bottom: 1px #383e45 solid;
+  margin-bottom: 60px;
+}
+
+.about-box{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-img{
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 24px;
+}
+
+.content-title{
+  font-size: 1rem;
+  margin: 16px 0;
+  font-weight: bold;
+}
+
+.about-text{
+  width: 400px;
+  text-align: left;
+}
+
+/*grid*/
+
+.grid{
+  display: grid;
+  gap: 26px;
+  grid-template-columns: 1fr 1fr 1fr;
+  margin-bottom: 120px;
+}
+
+/*footer*/
+#footer{
+font-size: 0.5rem;
+margin: 5px 0;
+}

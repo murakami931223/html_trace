@@ -1,0 +1,145 @@
+@charset "utf-8";
+
+@media (max-width: 768px) {
+  /*
+  共通部分----------------------------------------*/
+  html{
+    font-weight: 400;
+  }
+
+  /*
+  ハンバーガーメニュー----------------------------*/
+
+  /*スライドメニュー*/
+  .main-nav{
+    display: inline-block;
+    flex-direction: column;
+    position: fixed;
+    padding: 0;
+    width: 80%;
+    left: 50%;
+    transform: translateX(-50%);
+    top: -100vh;
+    transition: ease .4s;
+    z-index: 97;
+  }
+  
+  .main-nav li{
+    border-left: 0;
+    border-right: 0;
+  }
+
+  .main-nav li+li{
+    border-right: 0;
+    border-top: rgba(255, 255, 255, .5) solid 1px;
+  }
+
+  /*開くボタン*/
+  .menu-open{
+    opacity: 1;
+    display: block;
+    position: fixed;
+    top: 16px;
+    right: 20px;
+    width: 42px;
+    height: 42px;
+    z-index: 98;
+    cursor: pointer;
+  }
+
+  .menu-open span{
+    width: 75%;
+    height: 3px;
+    background-color: #000;
+    position: absolute;
+    transition: ease .4s;
+    left: 12px;
+  }
+  
+  .menu-open span:nth-child(1){
+    top: 0;
+  }
+
+  .menu-open span:nth-child(2){
+    top: 10px;
+  }
+
+  .menu-open span:nth-child(3){
+    top: 20px;
+  }
+
+  /*ハンバーガーメニュークリック後*/
+  .hamburger-nav .menu-active{
+    transform: translateX(0);
+  }
+
+  .menu-active span:nth-child(1){
+    top: 8px;
+    transform: rotate(45deg);
+  }
+
+  .menu-active span:nth-child(2){
+    opacity: 0;
+    transform: rotate(45deg);
+  }
+
+  .menu-active span:nth-child(3){
+    top: 8px;
+    transform: rotate(-45deg);
+  }
+
+  .hamburger-nav{
+    top: 60px;
+  }
+
+  /*
+  メイン--------------------------------*/
+  .container{
+  padding: 120px 5%;
+ }
+
+ /*
+ ご挨拶------------------------------*/
+ .content-title{
+  font-size: 30px; 
+  font-weight: normal;
+ }
+
+ .ruby{
+  font-weight: normal;
+  letter-spacing: 0.1em;
+ }
+
+ /*
+ センター----------------------------*/
+ .center-box{
+  gap: 2rem;
+ }
+
+ /*
+ リクルート---------------------------*/
+ .recruit-item{
+  width: 50%;
+ }
+
+ /*
+ フッター------------------------------*/
+ .footer-wrapper{
+  padding: 0 5%;
+ }
+
+ .footer-nav{
+  flex-direction: column;
+ }
+
+ .footer-nav li{
+  padding: 10px 20px;
+  border-bottom: #270407 solid 1px;
+  border-left: 0;
+  border-right: 0;
+ }
+
+ .footer-nav li+li{
+  border-right: 0;
+ }
+}

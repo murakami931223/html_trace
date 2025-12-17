@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+   <meta charset="utf-8" />
+      <meta name="viewport" content="width=device-width,initial-scale=1" />
+      <title>My Work</title>
+      <meta name="description" content="My Workのデモ" /> 
+
+      <!--アイコンスクリプト-->
+      <script src="https://kit.fontawesome.com/52db6cca94.js" crossorigin="anonymous"></script>
+      
+      <!--css-->
+      <link rel="stylesheet" href="https://unpkg.com/destyle.css@3.0.2/destyle.min.css">
+      <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header id="header" class="wrapper">
+      <a href="#home"><img class="logo" src="images/logo.svg" alt="サイトタイトル"></a>
+      <nav>
+        <ul class="main-nav">
+          <li><a href="#about">About</a></li>
+          <li><a href="#works">Works</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="https://www.instagram.com/accounts/login/?next=%2Fyonnieins%2Ffeed%2F&source=profile_feed_tab&hl=ja"><i class="fa-brands fa-instagram"></i></a></li>
+        </ul>
+      </nav>
+    </header>
+
+      <img class="main-visual" src="images/mainvisual-pc.jpg" srcset="images/mainvisual-sp.jpg 640w" alt="メイン画像">
+    
+    <div class="wrapper">
+      <div id="about" class="container">
+        <h2 class="sub-title">About</h2>
+        <p class="about-text">Xxxxx Ashley</p>
+        <p class="about-text">
+          2th Floor xxxxx Building x-x-x Nishiazabu, Minato-ku, Tokyo 106-0031 Japan<br>
+          tel: 000-0000-0000<br>
+          url: www.xxxxxx.jp<br>
+          mail: xxx@xxxxxx.jp
+        </p>
+        <p class="about-text">プロフィールテキストテキストテキストテキストテキストテキストテキストテキストテキストスト テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト</p>
+
+      </div>
+
+        <div id="works" class="container">
+          <h2 class="sub-title">Works</h2>
+          <div class="grid">
+            <div class="item"><img src="images/works1.jpg" alt="work1"></div>
+            <div class="item"><img src="images/works2.jpg" alt="work2"></div>
+            <div class="item"><img src="images/works3.jpg" alt="work3"></div>
+            <div class="item"><img src="images/works4.jpg" alt="work4"></div>
+            <div class="item"><img src="images/works5.jpg" alt="work5"></div>
+            <div class="item"><img src="images/works6.jpg" alt="work6"></div>
+          </div>
+        </div>
+        
+        <div id="news" class="container">
+          <h2 class="sub-title">News</h2>
+          <dl>
+              <dt>2020.XX.XX</dt>
+              <dd>デザイン雑誌「ＸＸＸＸＸＸ Vol.11』に掲載していただきました。</dd>
+              <dt>2020.XX.XX</dt>
+              <dd>ＸＸ月ＸＸ日から写真集「ＸＸＸＸＸＸＸ」の販売を開始します。</dd>
+              <dt>2019.XX.XX</dt>
+              <dd>【イベント開催のお知らせ】テキストテキストテキストテキストテキストテキストテキスト</dd>
+              <dt>2019.XX.XX</dt>
+              <dd>デザイン雑誌「ＸＸＸＸＸＸ Vol.10』に掲載していただきました。</dd>
+              <dt>2019.XX.XX</dt>
+              <dd>【個展開催のお知らせ】テキストテキストテキストテキストテキストテキストテキスト</dd>
+
+          </dl>
+       </div>
+       <div id="contact" class="container">
+            <h2 class="sub-title">Contact</h2>
+            <form action="#">
+              <dl>
+                <dt><label for="name">NAME</label></dt>
+                <dd><input type="text" id="name" name="your-name"></dd>
+                <dt><label for="email">E-mail</label></dt>
+                <dd><input type="email" id="email" name="your-email"></dd>
+                <dt><label for="message">MESSAGE</label></dt>
+                <dd><textarea id="message" name="your-massage"></textarea></dd>
+              </dl>
+              <input type="submit" class="button" value="送信">   
+            </form>
+       </div>
+
+    </div>
+
+    <footer class="footer">
+      <p><small>&copy;2020 My Work</small></p>
+    </footer>
+    
+  </body>
+</html>

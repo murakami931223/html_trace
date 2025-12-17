@@ -1,0 +1,269 @@
+@charset "utf-8";
+
+/*共通部分*/
+html{
+  font-size: 100%;
+  scroll-behavior: smooth;
+  line-height: 1.5rem;
+}
+
+body{
+  color: #333;
+  font-size: 0.9rem;
+}
+
+img{
+  max-width: 100%;
+}
+
+/*warpper*/
+.wrapper{
+  max-width: 1200px;
+  padding: 0 16px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+/*ヘッダー*/
+.main-title{
+  padding-top: 26px;
+  padding-bottom: 26px;
+  font-size: 1.8rem;
+}
+
+.main-nav{
+  background-color: #333;
+}
+
+.main-nav ul{
+  display: flex;
+  padding: 10px;
+  color: #fff;
+}
+
+.main-nav li{
+  margin-right: 60px;
+}
+
+/*メイン画像部分*/
+.grid{
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+  object-fit: cover;
+}
+
+.item{
+  margin-top: 40px;
+  margin-bottom: 80px;
+}
+
+.item img{
+  margin-bottom: 1rem;
+}
+
+.sub-title{
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.item h2{
+  font-size: 1rem;
+}
+
+.readmore{
+  margin-top: 1rem;
+  text-align: center; 
+}
+
+.readmore a{
+  position: relative;
+}
+
+.readmore a::after{
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px;
+  background: #333;
+  transition: all 0.2s ease;
+}
+
+.readmore a:hover::after{
+  opacity: 0;
+  bottom: -5px;
+}
+
+.twocolumn{
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 50px;
+}
+
+/*メイン部分*/
+article{
+  width: 68%;
+}
+
+.post-info{
+  margin: 1rem 0;
+  display: flex;
+}
+
+.post-cat{
+  margin-left: 1.5rem;
+}
+
+.main-article{
+  margin-bottom: 80px;
+}
+
+.main-article h2{
+  line-height: 2.3rem;
+}
+
+.main-text{
+  padding: 0 10%;
+  margin-top: 1rem;
+
+}
+
+/*サイドバー部分*/
+aside{
+  width: 28%;
+  text-align: center;
+  font-size: 0.8rem;
+}
+
+.aside-content{
+  margin-bottom: 60px;
+}
+
+.about-img{
+  height: 130px;
+  width: 130px;
+  border-radius: 50%;
+  margin-bottom: 30px;
+}
+
+.content-title{
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.about-text{
+  text-align: left;
+  margin-top: 30px;
+}
+
+.ranking-img{
+  margin-top: 30px;
+}
+
+.ranking-text{
+  margin: 5px 0;
+  text-align: left;
+}
+
+ul.for-list{
+  border-top: #333 1px solid;
+  margin-top: 30px;
+}
+
+.for-list li{
+  border-bottom: #333 1px solid;
+  padding: 15px;
+  text-align: left;
+}
+
+/*フッター*/
+.footer{
+  font-size: 0.8rem;
+  background-color: #f7f7f7;
+}
+
+.for-flex{
+  display: flex;
+  justify-content: space-between;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.footer-title{
+  font-size: 1rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.footer-content{
+  width: 30%;
+}
+
+.footer-text{
+  text-align: left;
+  margin-top: 30px;
+}
+
+.footer-aboutlist{
+  margin-top: 20px;
+  line-height: 1.7rem;
+}
+
+.footer-aboutlist li{
+  position: relative;
+  padding-left: 15px;
+}
+
+.footer-aboutlist li::before{
+  content: '';
+  display: inline-block;
+  position: absolute;
+  left: 0px;
+	box-sizing: border-box;
+	width: 6px;
+	height: 6px;
+	border: 6px solid transparent;
+	border-left: 8px solid #333;
+  margin-top: 6px;
+}
+
+.copyright{
+  font-size: 0.7rem;
+  text-align: center;
+  padding: 10px 0;
+}
+
+/*スマホ表示*/
+@media screen and (max-width: 600px){
+  /*フレックス表示の無効化*/
+  .twocolumn{
+    flex-direction: column;
+  }
+
+  .for-flex{
+    flex-direction: column;
+  }
+
+  article,
+  aside,
+  .footer-content{
+    width: 100%;
+  }
+
+  /*ヘッダー*/
+  ul.wrapper{
+   overflow-x: scroll; 
+  }
+
+  .main-nav li{
+    margin-right: 1.5rem;
+  }
+
+  /*フッター*/
+  .footer-content{
+    margin-bottom: 30px;
+  }
+  
+}
